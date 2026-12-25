@@ -5,7 +5,7 @@
       "type": "Feature",
       "properties": {
         "source": "swisstopo swissBOUNDARIES3D",
-        "source:date": "2026-01-01"
+        "source:date": "2027-01-01"
       },
       "geometry": {
         "type": "LineString",
@@ -247,8 +247,8 @@
             46.4081211517927
           ],
           [
-            8.28030811218024,
-            46.408006278790964
+            8.280253697164081,
+            46.40796009138482
           ],
           [
             8.280096716200834,
