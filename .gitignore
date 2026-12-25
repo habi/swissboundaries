@@ -10,3 +10,6 @@ __pycache__/
 !reports/
 !history/
 !output/
+
+# Published via GitHub Pages, but too large to commit to GitHub.
+output/iou_changes.html

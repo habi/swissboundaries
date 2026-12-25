@@ -20,6 +20,8 @@ The initial prompts to Claude.ai were:
 You can check the [latest comparison results](https://github.com/habi/swissboundaries/blob/main/output/detailed_results.csv), or view the most recent run summary in [the Actions tab].
 The latest results are shown as a (searchable) table on http://boundaries.osm.ch/
 Historic data is saved as CSV files to the [history](./history/) directory.
+The generated `output/iou_changes.html` chart is deployed to GitHub Pages but is
+not committed to Git, because it can exceed GitHub's 100 MB file limit.
 
 ## Automation
 

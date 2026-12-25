@@ -125,7 +125,6 @@ jobs:
         git add output/ history/
         git diff --quiet && git diff --staged --quiet || git commit -m "Update boundary comparison results - $(date +'%Y-%m-%d') [skip ci]"
         git push
-      continue-on-error: true
       
     - name: Upload artifacts
       uses: actions/upload-artifact@v4
