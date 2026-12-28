@@ -1,4 +1,4 @@
-Generated: 2026-12-27 08:43:57 UTC
+Generated: 2026-12-28 09:43:23 UTC
 
 ## Dataset Overview
 
@@ -28,13 +28,13 @@ Generated: 2026-12-27 08:43:57 UTC
 | IoU ≥ 0.90 |     1 |      0.047 |
 | IoU < 0.90 |     4 |      0.190 |
 
-## Historical Comparison (vs 2026-12-26)
+## Historical Comparison (vs 2026-12-27)
 
 | Metric                           | Value   |
 |----------------------------------|---------|
 | Previous mean IoU                |   0.999 |
 | Current mean IoU                 |   0.999 |
-| Change                           |  -0.000 |
+| Change                           |  +0.000 |
 | Previous mean area difference    |   0.073% |
 | Current mean area difference     |   0.073% |
 | Area difference change           |  +0.000% |
