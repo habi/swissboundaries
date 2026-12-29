@@ -1,4 +1,4 @@
-Generated: 2026-12-28 09:43:23 UTC
+Generated: 2026-12-29 09:26:54 UTC
 
 ## Dataset Overview
 
@@ -28,7 +28,7 @@ Generated: 2026-12-28 09:43:23 UTC
 | IoU ≥ 0.90 |     1 |      0.047 |
 | IoU < 0.90 |     4 |      0.190 |
 
-## Historical Comparison (vs 2026-12-27)
+## Historical Comparison (vs 2026-12-28)
 
 | Metric                           | Value   |
 |----------------------------------|---------|
