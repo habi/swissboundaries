@@ -6,7 +6,14 @@
     <description>Daily changes in Swiss municipality boundary quality between swisstopo swissBOUNDARIES3D and OpenStreetMap</description>
     <language>en</language>
     <atom:link href="https://boundaries.osm.ch/rss.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Tue, 29 Dec 2026 09:26:59 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 09:16:53 GMT</lastBuildDate>
+    <item>
+      <title>2026-12-30: no significant changes</title>
+      <link>https://boundaries.osm.ch/</link>
+      <description><![CDATA[<h3>Global metric changes</h3><ul><li>Mean IoU: +0.0000 ▲</li><li>Mean area difference: -0.0001 pp ▼</li><li>Mean Hausdorff distance: -0.124 m ▼</li></ul><p><a href="https://boundaries.osm.ch/">Full report</a></p>]]></description>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">https://boundaries.osm.ch/#run-2026-12-30</guid>
+    </item>
     <item>
       <title>2026-12-29: no significant changes</title>
       <link>https://boundaries.osm.ch/</link>
@@ -629,13 +636,6 @@
       <description><![CDATA[<h3>Global metric changes</h3><ul><li>Mean IoU: +0.0000 ▲</li><li>Mean area difference: -0.0003 pp ▼</li><li>Mean Hausdorff distance: -0.043 m ▼</li></ul><h3>Improvements (6)</h3><ul><li><strong>Crassier</strong> (BFS 5714) <a href="https://www.openstreetmap.org/relation/1684929">OSM</a>: IoU 0.9977 → 1.0000 (+0.0023)</li><li><strong>Senarclens</strong> (BFS 5499) <a href="https://www.openstreetmap.org/relation/1685150">OSM</a>: IoU 0.9983 → 1.0000 (+0.0017)</li><li><strong>Arnex-sur-Nyon</strong> (BFS 5701) <a href="https://www.openstreetmap.org/relation/1684834">OSM</a>: IoU 0.9977 → 1.0000 (+0.0022)</li><li><strong>Lussy-sur-Morges</strong> (BFS 5640) <a href="https://www.openstreetmap.org/relation/1685038">OSM</a>: IoU 0.9979 → 0.9991 (+0.0012)</li><li><strong>Borex</strong> (BFS 5706) <a href="https://www.openstreetmap.org/relation/1684860">OSM</a>: IoU 0.9972 → 1.0000 (+0.0028)</li><li><strong>Wollerau</strong> (BFS 1323) <a href="https://www.openstreetmap.org/relation/1683123">OSM</a>: IoU 0.9986 → 1.0000 (+0.0014)</li></ul><p><a href="https://boundaries.osm.ch/">Full report</a></p>]]></description>
       <pubDate>Tue, 25 Aug 2026 00:00:00 GMT</pubDate>
       <guid isPermaLink="false">https://boundaries.osm.ch/#run-2026-08-25</guid>
-    </item>
-    <item>
-      <title>2026-08-24: 8 improvements</title>
-      <link>https://boundaries.osm.ch/</link>
-      <description><![CDATA[<h3>Global metric changes</h3><ul><li>Mean IoU: +0.0000 ▲</li><li>Mean area difference: -0.0002 pp ▼</li><li>Mean Hausdorff distance: -0.044 m ▼</li></ul><h3>Improvements (8)</h3><ul><li><strong>Stettlen</strong> (BFS 358) <a href="https://www.openstreetmap.org/relation/1682675">OSM</a>: IoU 0.9987 → 1.0000 (+0.0013)</li><li><strong>Chêne-Bougeries</strong> (BFS 6612) <a href="https://www.openstreetmap.org/relation/1685465">OSM</a>: IoU 0.9989 → 1.0000 (+0.0011)</li><li><strong>Chêne-Bourg</strong> (BFS 6613) <a href="https://www.openstreetmap.org/relation/1685466">OSM</a>: IoU 0.9975 → 1.0000 (+0.0024)</li><li><strong>Pierrafortscha</strong> (BFS 2216) <a href="https://www.openstreetmap.org/relation/1683377">OSM</a>: IoU 0.9989 → 1.0000 (+0.0011)</li><li><strong>Schwerzenbach</strong> (BFS 197) <a href="https://www.openstreetmap.org/relation/1682205">OSM</a>: IoU 0.9981 → 1.0000 (+0.0019)</li><li><strong>Fällanden</strong> (BFS 193) <a href="https://www.openstreetmap.org/relation/1682126">OSM</a>: IoU 0.9988 → 1.0000 (+0.0012)</li><li><strong>Greifensee</strong> (BFS 194) <a href="https://www.openstreetmap.org/relation/1682130">OSM</a>: IoU 0.9979 → 1.0000 (+0.0021)</li><li><strong>Zumikon</strong> (BFS 160) <a href="https://www.openstreetmap.org/relation/1682247">OSM</a>: IoU 0.9990 → 1.0000 (+0.0010)</li></ul><p><a href="https://boundaries.osm.ch/">Full report</a></p>]]></description>
-      <pubDate>Mon, 24 Aug 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="false">https://boundaries.osm.ch/#run-2026-08-24</guid>
     </item>
   </channel>
 </rss>

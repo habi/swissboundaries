@@ -1,4 +1,4 @@
-Generated: 2026-12-29 09:26:54 UTC
+Generated: 2026-12-30 09:16:45 UTC
 
 ## Dataset Overview
 
@@ -17,7 +17,7 @@ Generated: 2026-12-29 09:26:54 UTC
 | Median IoU                | 1.0000 |
 | Mean area difference      | 0.073% |
 | Mean symmetric difference | 0.078% |
-| Mean Hausdorff distance   | 10.7256 |
+| Mean Hausdorff distance   | 10.6013 |
 
 ## Quality Distribution
 
@@ -28,7 +28,7 @@ Generated: 2026-12-29 09:26:54 UTC
 | IoU ≥ 0.90 |     1 |      0.047 |
 | IoU < 0.90 |     4 |      0.190 |
 
-## Historical Comparison (vs 2026-12-28)
+## Historical Comparison (vs 2026-12-29)
 
 | Metric                           | Value   |
 |----------------------------------|---------|
@@ -37,10 +37,10 @@ Generated: 2026-12-29 09:26:54 UTC
 | Change                           |  +0.000 |
 | Previous mean area difference    |   0.073% |
 | Current mean area difference     |   0.073% |
-| Area difference change           |  +0.000% |
+| Area difference change           |  -0.000% |
 | Previous mean Hausdorff distance |  10.726 |
-| Current mean Hausdorff distance  |  10.726 |
-| Hausdorff change                 |  +0.000 |
+| Current mean Hausdorff distance  |  10.601 |
+| Hausdorff change                 |  -0.124 |
 
 ## Worst 10 Matches (by IoU)
 
