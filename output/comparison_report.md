@@ -1,4 +1,4 @@
-Generated: 2026-12-30 09:16:45 UTC
+Generated: 2026-12-31 09:19:34 UTC
 
 ## Dataset Overview
 
@@ -13,22 +13,22 @@ Generated: 2026-12-30 09:16:45 UTC
 
 | Metric                    | Value  |
 |---------------------------|--------|
-| Mean IoU                  | 0.9992 |
+| Mean IoU                  | 0.9993 |
 | Median IoU                | 1.0000 |
-| Mean area difference      | 0.073% |
-| Mean symmetric difference | 0.078% |
-| Mean Hausdorff distance   | 10.6013 |
+| Mean area difference      | 0.069% |
+| Mean symmetric difference | 0.073% |
+| Mean Hausdorff distance   | 10.1976 |
 
 ## Quality Distribution
 
 | Quality    | Count | Percentage |
 |------------|-------|-----------:|
-| IoU ≥ 0.98 |  2100 |     99.668 |
-| IoU ≥ 0.95 |     2 |      0.095 |
-| IoU ≥ 0.90 |     1 |      0.047 |
+| IoU ≥ 0.98 |  2102 |     99.763 |
+| IoU ≥ 0.95 |     1 |      0.047 |
+| IoU ≥ 0.90 |     0 |      0.000 |
 | IoU < 0.90 |     4 |      0.190 |
 
-## Historical Comparison (vs 2026-12-29)
+## Historical Comparison (vs 2026-12-30)
 
 | Metric                           | Value   |
 |----------------------------------|---------|
@@ -36,30 +36,34 @@ Generated: 2026-12-30 09:16:45 UTC
 | Current mean IoU                 |   0.999 |
 | Change                           |  +0.000 |
 | Previous mean area difference    |   0.073% |
-| Current mean area difference     |   0.073% |
-| Area difference change           |  -0.000% |
-| Previous mean Hausdorff distance |  10.726 |
-| Current mean Hausdorff distance  |  10.601 |
-| Hausdorff change                 |  -0.124 |
+| Current mean area difference     |   0.069% |
+| Area difference change           |  -0.005% |
+| Previous mean Hausdorff distance |  10.601 |
+| Current mean Hausdorff distance  |  10.198 |
+| Hausdorff change                 |  -0.404 |
 
 ## Worst 10 Matches (by IoU)
 
-| name            |   bfs_nummer |      iou |   area_diff_pct |
-|:----------------|-------------:|---------:|----------------:|
-| Visp            |         6297 | 0.263001 |       73.6998   |
-| Gimel           |         5428 | 0.736275 |       26.3723   |
-| Lucens          |         5675 | 0.795312 |       20.4686   |
-| Weggis          |         1069 | 0.828151 |       17.1847   |
-| Obergerlafingen |         2528 | 0.945598 |        5.44459  |
-| Gerlafingen     |         2519 | 0.957437 |        4.03848  |
-| Stalden (VS)    |         6293 | 0.968272 |        0.506057 |
-| Eschenz         |         4806 | 0.982138 |        1.54071  |
-| Staldenried     |         6294 | 0.984012 |        0.769497 |
-| Bister          |         6172 | 0.992974 |        0.217409 |
+| name           |   bfs_nummer |      iou |   area_diff_pct |
+|:---------------|-------------:|---------:|----------------:|
+| Visp           |         6297 | 0.263001 |       73.6998   |
+| Gimel          |         5428 | 0.736275 |       26.3723   |
+| Lucens         |         5675 | 0.795312 |       20.4686   |
+| Weggis         |         1069 | 0.828151 |       17.1847   |
+| Stalden (VS)   |         6293 | 0.968272 |        0.506057 |
+| Eschenz        |         4806 | 0.982138 |        1.54071  |
+| Staldenried    |         6294 | 0.984012 |        0.769497 |
+| Bister         |         6172 | 0.992974 |        0.217409 |
+| Bettmeralp     |         6205 | 0.993886 |        0.266716 |
+| Visperterminen |         6298 | 0.994515 |        0.35265  |
 
 ## Most Improved (if historical data available)
 
-No significant improvements detected.
+| name            |   bfs_nummer |   prev_iou |   curr_iou |   improvement |   relation |
+|:----------------|-------------:|-----------:|-----------:|--------------:|-----------:|
+| Obergerlafingen |         2528 |   0.945598 |   0.999988 |    0.0543908  |    1683562 |
+| Gerlafingen     |         2519 |   0.957437 |   0.999991 |    0.0425539  |    1683508 |
+| Dozwil          |         4406 |   0.998126 |   0.999986 |    0.00186048 |    1684514 |
 
 ## Most Deteriorated (if historical data available)
 
