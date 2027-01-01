@@ -1,4 +1,4 @@
-Generated: 2027-01-01 19:20:50 UTC
+Generated: 2027-01-01 19:30:11 UTC
 
 ## Dataset Overview
 
@@ -35,12 +35,12 @@ Generated: 2027-01-01 19:20:50 UTC
 | Previous mean IoU                |   1.000 |
 | Current mean IoU                 |   1.000 |
 | Change                           |  +0.000 |
-| Previous mean area difference    |   0.025% |
+| Previous mean area difference    |   0.002% |
 | Current mean area difference     |   0.002% |
-| Area difference change           |  -0.023% |
-| Previous mean Hausdorff distance |   2.841 |
+| Area difference change           |  +0.000% |
+| Previous mean Hausdorff distance |   0.788 |
 | Current mean Hausdorff distance  |   0.788 |
-| Hausdorff change                 |  -2.053 |
+| Hausdorff change                 |  +0.000 |
 
 ## Worst 10 Matches (by IoU)
 
@@ -59,17 +59,7 @@ Generated: 2027-01-01 19:20:50 UTC
 
 ## Most Improved (if historical data available)
 
-| name           |   bfs_nummer |   prev_iou |   curr_iou |   improvement |   relation |
-|:---------------|-------------:|-----------:|-----------:|--------------:|-----------:|
-| Gimel          |         5428 |   0.736275 |   0.999997 |    0.263721   |    1684985 |
-| Lucens         |         5675 |   0.795312 |   0.999997 |    0.204685   |    1868686 |
-| Stalden (VS)   |         6293 |   0.968272 |   0.997419 |    0.0291466  |    1685379 |
-| Staldenried    |         6294 |   0.984012 |   0.999997 |    0.0159847  |    1685380 |
-| Bettmeralp     |         6205 |   0.993886 |   0.997956 |    0.00406999 |    3411183 |
-| Randa          |         6287 |   0.997192 |   0.999998 |    0.00280626 |    1685353 |
-| Täsch          |         6295 |   0.997393 |   0.999998 |    0.00260485 |    1685386 |
-| Visperterminen |         6298 |   0.997465 |   0.999998 |    0.0025331  |    1685399 |
-| Grengiols      |         6177 |   0.997285 |   0.999297 |    0.00201125 |    1685311 |
+No significant improvements detected.
 
 ## Most Deteriorated (if historical data available)
 

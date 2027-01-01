@@ -6,11 +6,11 @@
     <description>Daily changes in Swiss municipality boundary quality between swisstopo swissBOUNDARIES3D and OpenStreetMap</description>
     <language>en</language>
     <atom:link href="https://boundaries.osm.ch/rss.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Fri, 01 Jan 2027 19:20:57 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 19:30:17 GMT</lastBuildDate>
     <item>
-      <title>2027-01-01: 9 improvements</title>
+      <title>2027-01-01: no significant changes</title>
       <link>https://boundaries.osm.ch/</link>
-      <description><![CDATA[<h3>Global metric changes</h3><ul><li>Mean IoU: +0.0003 ▲</li><li>Mean area difference: -0.0232 pp ▼</li><li>Mean Hausdorff distance: -2.053 m ▼</li></ul><h3>Improvements (9)</h3><ul><li><strong>Randa</strong> (BFS 6287) <a href="https://www.openstreetmap.org/relation/1685353">OSM</a>: IoU 0.9972 → 1.0000 (+0.0028)</li><li><strong>Stalden (VS)</strong> (BFS 6293) <a href="https://www.openstreetmap.org/relation/1685379">OSM</a>: IoU 0.9683 → 0.9974 (+0.0291)</li><li><strong>Staldenried</strong> (BFS 6294) <a href="https://www.openstreetmap.org/relation/1685380">OSM</a>: IoU 0.9840 → 1.0000 (+0.0160)</li><li><strong>Grengiols</strong> (BFS 6177) <a href="https://www.openstreetmap.org/relation/1685311">OSM</a>: IoU 0.9973 → 0.9993 (+0.0020)</li><li><strong>Täsch</strong> (BFS 6295) <a href="https://www.openstreetmap.org/relation/1685386">OSM</a>: IoU 0.9974 → 1.0000 (+0.0026)</li><li><strong>Visperterminen</strong> (BFS 6298) <a href="https://www.openstreetmap.org/relation/1685399">OSM</a>: IoU 0.9975 → 1.0000 (+0.0025)</li><li><strong>Lucens</strong> (BFS 5675) <a href="https://www.openstreetmap.org/relation/1868686">OSM</a>: IoU 0.7953 → 1.0000 (+0.2047)</li><li><strong>Gimel</strong> (BFS 5428) <a href="https://www.openstreetmap.org/relation/1684985">OSM</a>: IoU 0.7363 → 1.0000 (+0.2637)</li><li><strong>Bettmeralp</strong> (BFS 6205) <a href="https://www.openstreetmap.org/relation/3411183">OSM</a>: IoU 0.9939 → 0.9980 (+0.0041)</li></ul><p><a href="https://boundaries.osm.ch/">Full report</a></p>]]></description>
+      <description><![CDATA[<h3>Global metric changes</h3><ul><li>Mean IoU: +0.0000 ▼</li><li>Mean area difference: +0.0000 pp ▲</li><li>Mean Hausdorff distance: +0.000 m ▲</li></ul><p><a href="https://boundaries.osm.ch/">Full report</a></p>]]></description>
       <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
       <guid isPermaLink="false">https://boundaries.osm.ch/#run-2027-01-01</guid>
     </item>
