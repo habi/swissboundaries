@@ -6,7 +6,14 @@
     <description>Daily changes in Swiss municipality boundary quality between swisstopo swissBOUNDARIES3D and OpenStreetMap</description>
     <language>en</language>
     <atom:link href="https://boundaries.osm.ch/rss.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Thu, 31 Dec 2026 09:19:38 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 09:41:23 GMT</lastBuildDate>
+    <item>
+      <title>2027-01-01: 8 improvements</title>
+      <link>https://boundaries.osm.ch/</link>
+      <description><![CDATA[<h3>Global metric changes</h3><ul><li>Mean IoU: +0.0004 ▲</li><li>Mean area difference: -0.0436 pp ▼</li><li>Mean Hausdorff distance: -7.356 m ▼</li></ul><h3>Improvements (8)</h3><ul><li><strong>Ernen</strong> (BFS 6056) <a href="https://www.openstreetmap.org/relation/1685300">OSM</a>: IoU 0.9967 → 1.0000 (+0.0033)</li><li><strong>Binn</strong> (BFS 6054) <a href="https://www.openstreetmap.org/relation/1685275">OSM</a>: IoU 0.9986 → 1.0000 (+0.0013)</li><li><strong>Weggis</strong> (BFS 1069) <a href="https://www.openstreetmap.org/relation/1682929">OSM</a>: IoU 0.8282 → 1.0000 (+0.1718)</li><li><strong>Grengiols</strong> (BFS 6177) <a href="https://www.openstreetmap.org/relation/1685311">OSM</a>: IoU 0.9955 → 0.9973 (+0.0018)</li><li><strong>Naters</strong> (BFS 6007) <a href="https://www.openstreetmap.org/relation/1685345">OSM</a>: IoU 0.9970 → 1.0000 (+0.0030)</li><li><strong>Visperterminen</strong> (BFS 6298) <a href="https://www.openstreetmap.org/relation/1685399">OSM</a>: IoU 0.9945 → 0.9975 (+0.0030)</li><li><strong>Visp</strong> (BFS 6297) <a href="https://www.openstreetmap.org/relation/1685398">OSM</a>: IoU 0.2630 → 1.0000 (+0.7370)</li><li><strong>Brig-Glis</strong> (BFS 6002) <a href="https://www.openstreetmap.org/relation/1685283">OSM</a>: IoU 0.9959 → 1.0000 (+0.0041)</li></ul><p><a href="https://boundaries.osm.ch/">Full report</a></p>]]></description>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">https://boundaries.osm.ch/#run-2027-01-01</guid>
+    </item>
     <item>
       <title>2026-12-31: 3 improvements</title>
       <link>https://boundaries.osm.ch/</link>
@@ -629,13 +636,6 @@
       <description><![CDATA[<h3>Global metric changes</h3><ul><li>Mean IoU: +0.0000 ▲</li><li>Mean area difference: -0.0000 pp ▼</li><li>Mean Hausdorff distance: -0.001 m ▼</li></ul><h3>Improvements (1)</h3><ul><li><strong>Gurbrü</strong> (BFS 665) <a href="https://www.openstreetmap.org/relation/1682463">OSM</a>: IoU 0.9977 → 1.0000 (+0.0022)</li></ul><p><a href="https://boundaries.osm.ch/">Full report</a></p>]]></description>
       <pubDate>Thu, 27 Aug 2026 00:00:00 GMT</pubDate>
       <guid isPermaLink="false">https://boundaries.osm.ch/#run-2026-08-27</guid>
-    </item>
-    <item>
-      <title>2026-08-26: 13 improvements</title>
-      <link>https://boundaries.osm.ch/</link>
-      <description><![CDATA[<h3>Global metric changes</h3><ul><li>Mean IoU: +0.0000 ▲</li><li>Mean area difference: -0.0002 pp ▼</li><li>Mean Hausdorff distance: -0.037 m ▼</li></ul><h3>Improvements (13)</h3><ul><li><strong>Schönenwerd</strong> (BFS 2583) <a href="https://www.openstreetmap.org/relation/1683574">OSM</a>: IoU 0.9983 → 1.0000 (+0.0017)</li><li><strong>Bournens</strong> (BFS 5472) <a href="https://www.openstreetmap.org/relation/1684864">OSM</a>: IoU 0.9984 → 1.0000 (+0.0016)</li><li><strong>Sullens</strong> (BFS 5501) <a href="https://www.openstreetmap.org/relation/1685157">OSM</a>: IoU 0.9989 → 1.0000 (+0.0011)</li><li><strong>Daillens</strong> (BFS 5480) <a href="https://www.openstreetmap.org/relation/1684940">OSM</a>: IoU 0.9990 → 1.0000 (+0.0010)</li><li><strong>Eppenberg-Wöschnau</strong> (BFS 2574) <a href="https://www.openstreetmap.org/relation/1683499">OSM</a>: IoU 0.9985 → 1.0000 (+0.0015)</li><li><strong>Bettens</strong> (BFS 5471) <a href="https://www.openstreetmap.org/relation/1684851">OSM</a>: IoU 0.9989 → 1.0000 (+0.0011)</li><li><strong>Penthalaz</strong> (BFS 5495) <a href="https://www.openstreetmap.org/relation/1685096">OSM</a>: IoU 0.9990 → 1.0000 (+0.0010)</li><li><strong>Gretzenbach</strong> (BFS 2576) <a href="https://www.openstreetmap.org/relation/1683511">OSM</a>: IoU 0.9984 → 1.0000 (+0.0016)</li><li><strong>Etziken</strong> (BFS 2518) <a href="https://www.openstreetmap.org/relation/1683502">OSM</a>: IoU 0.9986 → 1.0000 (+0.0014)</li><li><strong>Niedergösgen</strong> (BFS 2495) <a href="https://www.openstreetmap.org/relation/1683557">OSM</a>: IoU 0.9985 → 1.0000 (+0.0015)</li><li><strong>Subingen</strong> (BFS 2532) <a href="https://www.openstreetmap.org/relation/1683581">OSM</a>: IoU 0.9987 → 1.0000 (+0.0013)</li><li><strong>Däniken</strong> (BFS 2572) <a href="https://www.openstreetmap.org/relation/1683497">OSM</a>: IoU 0.9984 → 1.0000 (+0.0016)</li><li><strong>Penthaz</strong> (BFS 5496) <a href="https://www.openstreetmap.org/relation/1685097">OSM</a>: IoU 0.9982 → 1.0000 (+0.0018)</li></ul><p><a href="https://boundaries.osm.ch/">Full report</a></p>]]></description>
-      <pubDate>Wed, 26 Aug 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="false">https://boundaries.osm.ch/#run-2026-08-26</guid>
     </item>
   </channel>
 </rss>
