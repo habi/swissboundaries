@@ -809,33 +809,13 @@ def create_trend_visualizations(results_df, historical_df):
         "mean_sym_diff",
     ]
 
-    # Calculate quality distribution over time. Bin each row's IoU once
-    # (NaN stays NaN, i.e. unmatched) and group by date in a single vectorized
-    # pass, rather than re-scanning the whole (ever-growing) all_data once
-    # per distinct date.
-    quality_bin = pd.cut(
-        all_data["iou"],
-        bins=[float("-inf"), 0.90, 0.95, 0.98, float("inf")],
-        labels=["Poor", "Fair", "Good", "Excellent"],
-        right=False,
+    # IoU distribution per date (describe() statistics; NaN = unmatched is ignored)
+    quality_df = (
+        all_data.groupby("date")["iou"]
+        .describe(percentiles=[0.01, 0.05, 0.25, 0.5, 0.75])
+        .dropna(subset=["mean"])
+        .reset_index()
     )
-    quality_counts = (
-        quality_bin.groupby(all_data["date"], observed=False)
-        .value_counts()
-        .unstack(fill_value=0)
-        .reindex(columns=["Excellent", "Good", "Fair", "Poor"], fill_value=0)
-        .rename_axis(columns=None)
-    )
-    missing_counts = all_data["iou"].isna().groupby(all_data["date"]).sum()
-
-    quality_df = quality_counts.copy()
-    quality_df["Missing"] = missing_counts.reindex(quality_df.index, fill_value=0)
-    # Only keep dates that had at least one matched (non-missing) municipality,
-    # matching the original "if len(matched_data) > 0" behaviour.
-    quality_df = quality_df[
-        quality_df[["Excellent", "Good", "Fair", "Poor"]].sum(axis=1) > 0
-    ]
-    quality_df = quality_df.reset_index()
 
     # Create interactive Plotly charts
     if len(summary) > 1:
@@ -869,34 +849,32 @@ def create_trend_visualizations(results_df, historical_df):
         )
         fig_iou.write_html("output/iou_trend.html")
 
-        # Quality distribution stacked area chart
+        # IoU distribution over time (floating percentile bands)
         fig_quality = go.Figure()
-        colors = {
-            "Excellent": "#2ecc71",
-            "Good": "#3498db",
-            "Fair": "#f39c12",
-            "Poor": "#e74c3c",
-            "Missing": "#888888",
-        }
-
-        for quality in ["Excellent", "Good", "Fair", "Poor", "Missing"]:
-            if quality in quality_df.columns:
-                fig_quality.add_trace(
-                    go.Scatter(
-                        x=quality_df["date"],
-                        y=quality_df[quality],
-                        mode="lines",
-                        name=quality,
-                        stackgroup="one",
-                        fillcolor=colors[quality],
-                        line=dict(width=0.5, color=colors[quality]),
-                    )
+        series = [
+            ("min", "Min", "#e74c3c", "dot"),
+            ("1%", "1st percentile", "#e67e22", "dash"),
+            ("5%", "5th percentile", "#f39c12", "dash"),
+            ("25%", "25th percentile", "#3498db", "solid"),
+            ("50%", "Median", "#2ecc71", "solid"),
+            ("75%", "75th percentile", "#3498db", "solid"),
+            ("max", "Max", "#888888", "dot"),
+        ]
+        for col, name, color, dash in series:
+            fig_quality.add_trace(
+                go.Scatter(
+                    x=quality_df["date"],
+                    y=quality_df[col],
+                    mode="lines+markers",
+                    name=name,
+                    line=dict(color=color, width=2, dash=dash),
                 )
+            )
 
         fig_quality.update_layout(
-            title="Quality Distribution Over Time",
+            title="IoU Distribution Over Time",
             xaxis_title="Date",
-            yaxis_title="Number of Municipalities",
+            yaxis_title="Intersection over Union (IoU)",
             hovermode="x unified",
             template="plotly_white",
             height=500,
@@ -2046,20 +2024,17 @@ def generate_report(results_df, historical_df):
             f"| Mean Hausdorff distance   | {matched_df['hausdorff_distance'].mean():.4f} |"
         )
 
-        excellent = (matched_df["iou"] >= 0.98).sum()
-        good = ((matched_df["iou"] >= 0.95) & (matched_df["iou"] < 0.98)).sum()
-        fair = ((matched_df["iou"] >= 0.90) & (matched_df["iou"] < 0.95)).sum()
-        poor = (matched_df["iou"] < 0.90).sum()
-
-        report_lines.append("\n## Quality Distribution")
-        report_lines.append("\n| Quality    | Count | Percentage |")
-        report_lines.append("|------------|-------|-----------:|")
-        report_lines.append(
-            f"| IoU ≥ 0.98 | {excellent:>5} | {excellent/matched*100:>10.3f} |"
+        # Describe the actual IoU distribution; low percentiles expose the tail
+        iou_stats = matched_df["iou"].describe(
+            percentiles=[0.001, 0.01, 0.05, 0.25, 0.5, 0.75]
         )
-        report_lines.append(f"| IoU ≥ 0.95 | {good:>5} | {good/matched*100:>10.3f} |")
-        report_lines.append(f"| IoU ≥ 0.90 | {fair:>5} | {fair/matched*100:>10.3f} |")
-        report_lines.append(f"| IoU < 0.90 | {poor:>5} | {poor/matched*100:>10.3f} |")
+        report_lines.append("\n## Quality Distribution")
+        report_lines.append("\n| IoU statistic | Value    |")
+        report_lines.append("|---------------|---------:|")
+        for stat, value in iou_stats.items():
+            label = "count" if stat == "count" else stat
+            value_str = f"{int(value)}" if stat == "count" else f"{value:.6f}"
+            report_lines.append(f"| {label:<13} | {value_str:>8} |")
 
         # Historical comparison
         if len(historical_df) > 0:
